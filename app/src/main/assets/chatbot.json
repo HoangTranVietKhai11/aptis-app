@@ -1,0 +1,33 @@
+[
+  {
+    "id": "cb1",
+    "topic": "Daily Routine",
+    "initialMessage": "Hi! Let's talk about your day. What time do you usually wake up?",
+    "messageNodes": [
+      {
+        "nodeId": "start",
+        "message": "Hi! Let's talk about your day. What time do you usually wake up?",
+        "userOptions": [
+          { "text": "I wake up early, at 6 AM.", "nextNodeId": "early", "xpReward": 10 },
+          { "text": "I often wake up late, around 9 AM.", "nextNodeId": "late", "xpReward": 10 }
+        ]
+      },
+      {
+        "nodeId": "early",
+        "message": "That's very early! Do you have breakfast right after waking up?",
+        "userOptions": [
+          { "text": "Yes, I usually have bread and eggs.", "nextNodeId": null, "xpReward": 15 },
+          { "text": "No, I usually go for a run first.", "nextNodeId": null, "xpReward": 15 }
+        ]
+      },
+      {
+        "nodeId": "late",
+        "message": "Do you feel tired if you sleep too much?",
+        "userOptions": [
+          { "text": "Sometimes. I should wake up earlier.", "nextNodeId": null, "xpReward": 10 },
+          { "text": "No, I feel great!", "nextNodeId": null, "xpReward": 10 }
+        ]
+      }
+    ]
+  }
+]

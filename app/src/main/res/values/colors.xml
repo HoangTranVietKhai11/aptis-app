@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors -->
+    <color name="primary">#6C63FF</color>
+    <color name="primary_dark">#5A52D5</color>
+    <color name="primary_light">#8B83FF</color>
+    <color name="secondary">#FF6584</color>
+    <color name="secondary_dark">#E5506F</color>
+    <color name="accent">#43E97B</color>
+    <color name="accent_dark">#38D870</color>
+
+    <!-- Background Colors -->
+    <color name="background">#0F0E1A</color>
+    <color name="background_card">#1A1929</color>
+    <color name="background_surface">#211F33</color>
+    <color name="background_elevated">#2A2840</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0AACC</color>
+    <color name="text_hint">#6B6585</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Skill Colors -->
+    <color name="color_vocabulary">#FF6B6B</color>
+    <color name="color_grammar">#4ECDC4</color>
+    <color name="color_listening">#45B7D1</color>
+    <color name="color_speaking">#96CEB4</color>
+    <color name="color_writing">#FFEAA7</color>
+    <color name="color_chatbot">#DDA0DD</color>
+    <color name="color_test">#F0A500</color>
+
+    <!-- Level Colors -->
+    <color name="level_beginner">#43E97B</color>
+    <color name="level_intermediate">#F0A500</color>
+    <color name="level_advanced">#FF6B6B</color>
+
+    <!-- Status Colors -->
+    <color name="success">#43E97B</color>
+    <color name="error">#FF6B6B</color>
+    <color name="warning">#F0A500</color>
+    <color name="info">#45B7D1</color>
+
+    <!-- Gamification -->
+    <color name="xp_gold">#FFD700</color>
+    <color name="streak_orange">#FF8C00</color>
+    <color name="badge_silver">#C0C0C0</color>
+    <color name="badge_gold">#FFD700</color>
+    <color name="badge_platinum">#E5E4E2</color>
+
+    <!-- UI Elements -->
+    <color name="divider">#2A2840</color>
+    <color name="ripple">#33FFFFFF</color>
+    <color name="overlay">#80000000</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Answer Options -->
+    <color name="answer_default">#1A1929</color>
+    <color name="answer_correct">#1B4D3E</color>
+    <color name="answer_wrong">#4D1B1B</color>
+    <color name="answer_selected">#2A2550</color>
+    <color name="answer_border_correct">#43E97B</color>
+    <color name="answer_border_wrong">#FF6B6B</color>
+    <color name="answer_border_selected">#6C63FF</color>
+</resources>

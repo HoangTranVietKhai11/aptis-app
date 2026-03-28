@@ -1,0 +1,32 @@
+{
+  "id": "mt1",
+  "title": "Aptis Mock Test 1",
+  "level": "intermediate",
+  "durationMinutes": 60,
+  "sections": [
+    {
+      "sectionName": "Grammar & Vocabulary",
+      "questions": [
+        {
+          "id": "mt1_g1",
+          "question": "If I ____ you, I would study harder.",
+          "options": ["am", "was", "were", "be"],
+          "correctIndex": 2,
+          "explanation": "Second conditional use 'were' for all subjects."
+        }
+      ]
+    },
+    {
+      "sectionName": "Reading",
+      "questions": [
+        {
+          "id": "mt1_r1",
+          "question": "What is the main idea of the passage?",
+          "options": ["Travel", "Business", "Health", "Education"],
+          "correctIndex": 0,
+          "explanation": "The passage discusses various travel destinations."
+        }
+      ]
+    }
+  ]
+}

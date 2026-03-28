@@ -1,0 +1,18 @@
+[
+  {
+    "id": "l1",
+    "title": "A Phone Call",
+    "level": "beginner",
+    "audioFileName": "l1_phone_call.mp3",
+    "transcript": "Hello, this is John. I'm calling about the apartment...",
+    "questions": [
+      {
+        "id": "lq1_1",
+        "question": "Why is John calling?",
+        "options": ["To buy a car", "About an apartment", "To invite a friend", "To order pizza"],
+        "correctIndex": 1,
+        "explanation": "John says 'I'm calling about the apartment'."
+      }
+    ]
+  }
+]

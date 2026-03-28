@@ -1,0 +1,42 @@
+[
+  {
+    "word": "abandon",
+    "meaning": "từ bỏ, ruồng bỏ",
+    "phonetic": "/əˈbændən/",
+    "example": "He abandoned the plan after several failures.",
+    "level": "beginner",
+    "category": "Verbs"
+  },
+  {
+    "word": "ability",
+    "meaning": "khả năng, năng lực",
+    "phonetic": "/əˈbɪləti/",
+    "example": "She has the ability to speak three languages.",
+    "level": "beginner",
+    "category": "Nouns"
+  },
+  {
+    "word": "accurate",
+    "meaning": "chính xác",
+    "phonetic": "/ˈækjərət/",
+    "example": "The map is accurate and easy to read.",
+    "level": "intermediate",
+    "category": "Adjectives"
+  },
+  {
+    "word": "beneficial",
+    "meaning": "có lợi",
+    "phonetic": "/ˌbenɪˈfɪʃl/",
+    "example": "Exercise is beneficial for your health.",
+    "level": "intermediate",
+    "category": "Adjectives"
+  },
+  {
+    "word": "comprehensive",
+    "meaning": "toàn diện",
+    "phonetic": "/ˌkɒmprɪˈhensɪv/",
+    "example": "The course provides a comprehensive study of the subject.",
+    "level": "advanced",
+    "category": "Adjectives"
+  }
+]

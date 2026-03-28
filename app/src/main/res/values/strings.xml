@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aptis Master</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Master the Aptis Exam</string>
+    <string name="onboarding_desc_1">Comprehensive preparation with all 4 skills: Listening, Reading, Writing &amp; Speaking</string>
+    <string name="onboarding_title_2">Learn Smarter, Not Harder</string>
+    <string name="onboarding_desc_2">Personalized learning paths, spaced repetition, and AI-powered pronunciation feedback</string>
+    <string name="onboarding_title_3">Stay Motivated Every Day</string>
+    <string name="onboarding_desc_3">Earn XP, maintain streaks, unlock badges and track your progress to exam success</string>
+    <string name="get_started">Get Started</string>
+    <string name="next">Next</string>
+    <string name="skip">Skip</string>
+
+    <!-- Home -->
+    <string name="home_greeting_morning">Good Morning! 🌅</string>
+    <string name="home_greeting_afternoon">Good Afternoon! ☀️</string>
+    <string name="home_greeting_evening">Good Evening! 🌙</string>
+    <string name="daily_goal">Daily Goal</string>
+    <string name="streak_days">Day Streak</string>
+    <string name="continue_learning">Continue Learning</string>
+    <string name="today_lesson">Today\'s Lesson</string>
+    <string name="your_progress">Your Progress</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_learn">Learn</string>
+    <string name="nav_test">Test</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Skills -->
+    <string name="skill_vocabulary">Vocabulary</string>
+    <string name="skill_grammar">Grammar</string>
+    <string name="skill_listening">Listening</string>
+    <string name="skill_speaking">Speaking</string>
+    <string name="skill_writing">Writing</string>
+    <string name="skill_chatbot">Chatbot</string>
+
+    <!-- Levels -->
+    <string name="level_beginner">Beginner</string>
+    <string name="level_intermediate">Intermediate</string>
+    <string name="level_advanced">Advanced</string>
+
+    <!-- Vocabulary -->
+    <string name="flashcard_tap_to_flip">Tap to see meaning</string>
+    <string name="flashcard_knew_it">I Knew It! ✓</string>
+    <string name="flashcard_review_again">Review Again</string>
+    <string name="vocab_quiz_title">Vocabulary Quiz</string>
+    <string name="select_correct_meaning">Select the correct meaning</string>
+
+    <!-- Grammar -->
+    <string name="grammar_lesson">Grammar Lesson</string>
+    <string name="grammar_quiz">Grammar Quiz</string>
+    <string name="check_answer">Check Answer</string>
+    <string name="next_question">Next Question</string>
+    <string name="explanation">Explanation</string>
+
+    <!-- Listening -->
+    <string name="listening_title">Listening Practice</string>
+    <string name="play_audio">Play Audio</string>
+    <string name="pause_audio">Pause</string>
+    <string name="replay_audio">Replay</string>
+    <string name="answer_questions">Answer Questions</string>
+
+    <!-- Speaking -->
+    <string name="speaking_title">Speaking Practice</string>
+    <string name="tap_to_speak">Tap the mic to speak</string>
+    <string name="listening_speech">Listening...</string>
+    <string name="your_pronunciation">Your Pronunciation Score</string>
+    <string name="try_again">Try Again</string>
+    <string name="perfect">Perfect!</string>
+
+    <!-- Writing -->
+    <string name="writing_title">Writing Practice</string>
+    <string name="writing_prompt">Writing Prompt</string>
+    <string name="your_response">Your Response</string>
+    <string name="word_count">Words: %d</string>
+    <string name="min_words">Minimum %d words</string>
+    <string name="submit_writing">Submit</string>
+    <string name="writing_feedback">Writing Feedback</string>
+
+    <!-- Chatbot -->
+    <string name="chatbot_title">AI Conversation</string>
+    <string name="chatbot_placeholder">Type your message...</string>
+    <string name="send">Send</string>
+    <string name="choose_topic">Choose a Topic</string>
+
+    <!-- Mock Test -->
+    <string name="mock_test_title">Aptis Mock Test</string>
+    <string name="start_test">Start Test</string>
+    <string name="submit_test">Submit Test</string>
+    <string name="test_result">Test Result</string>
+    <string name="your_score">Your Score</string>
+    <string name="pass">Pass ✓</string>
+    <string name="fail">Needs Improvement</string>
+
+    <!-- Gamification -->
+    <string name="xp_earned">+%d XP</string>
+    <string name="level_up">Level Up!</string>
+    <string name="badge_earned">Badge Earned!</string>
+    <string name="streak_broken">Streak broken 😢</string>
+    <string name="streak_continued">%d day streak! 🔥</string>
+
+    <!-- Profile -->
+    <string name="profile_title">My Profile</string>
+    <string name="total_xp">Total XP</string>
+    <string name="current_level">Current Level</string>
+    <string name="tests_taken">Tests Taken</string>
+    <string name="best_score">Best Score</string>
+    <string name="settings">Settings</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="notifications">Daily Reminders</string>
+    <string name="reminder_time">Reminder Time</string>
+
+    <!-- Common -->
+    <string name="correct">Correct! ✓</string>
+    <string name="incorrect">Incorrect ✗</string>
+    <string name="score">Score: %d/%d</string>
+    <string name="finish">Finish</string>
+    <string name="back">Back</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="loading">Loading...</string>
+    <string name="error_loading">Error loading content</string>
+    <string name="completion_rate">%d%% Complete</string>
+</resources>

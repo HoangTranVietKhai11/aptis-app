@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.aptismaster.app.ui.main.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/learnFragment"
+        android:name="com.aptismaster.app.ui.main.LearnFragment"
+        android:label="Learn"
+        tools:layout="@layout/fragment_learn">
+        <action
+            android:id="@+id/action_learn_to_vocabulary"
+            app:destination="@id/vocabularyFragment" />
+        <action
+            android:id="@+id/action_learn_to_grammar"
+            app:destination="@id/grammarFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/vocabularyFragment"
+        android:name="com.aptismaster.app.ui.vocabulary.VocabularyFragment"
+        android:label="Vocabulary"
+        tools:layout="@layout/fragment_vocabulary">
+        <action
+            android:id="@+id/action_vocab_to_flashcard"
+            app:destination="@id/flashcardFragment" />
+        <action
+            android:id="@+id/action_vocab_to_quiz"
+            app:destination="@id/vocabQuizFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/flashcardFragment"
+        android:name="com.aptismaster.app.ui.vocabulary.FlashcardFragment"
+        android:label="Flashcards"
+        tools:layout="@layout/fragment_flashcard" />
+
+    <fragment
+        android:id="@+id/vocabQuizFragment"
+        android:name="com.aptismaster.app.ui.vocabulary.VocabQuizFragment"
+        android:label="Vocabulary Quiz"
+        tools:layout="@layout/fragment_vocab_quiz" />
+
+    <fragment
+        android:id="@+id/grammarFragment"
+        android:name="com.aptismaster.app.ui.grammar.GrammarFragment"
+        android:label="Grammar"
+        tools:layout="@layout/fragment_grammar">
+        <action
+            android:id="@+id/action_grammar_to_lesson"
+            app:destination="@id/grammarLessonFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/grammarLessonFragment"
+        android:name="com.aptismaster.app.ui.grammar.GrammarLessonFragment"
+        android:label="Grammar Lesson"
+        tools:layout="@layout/fragment_grammar_lesson" />
+
+    <fragment
+        android:id="@+id/testFragment"
+        android:name="com.aptismaster.app.ui.test.TestFragment"
+        android:label="Test"
+        tools:layout="@layout/fragment_test" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.aptismaster.app.ui.profile.ProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile" />
+
+</navigation>

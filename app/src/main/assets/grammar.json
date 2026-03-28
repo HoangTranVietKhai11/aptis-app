@@ -1,0 +1,22 @@
+[
+  {
+    "id": "g1",
+    "title": "Present Simple",
+    "level": "beginner",
+    "explanation": "The present simple is used for daily habits, general truths, and fixed arrangements.",
+    "examples": [
+      "I go to school every day.",
+      "The sun rises in the east.",
+      "She doesn't like coffee."
+    ],
+    "questions": [
+      {
+        "id": "q1_1",
+        "question": "He ____ (work) in a bank.",
+        "options": ["work", "works", "working", "worked"],
+        "correctIndex": 1,
+        "explanation": "With 'he/she/it' in present simple, we add 's' to the verb."
+      }
+    ]
+  }
+]
